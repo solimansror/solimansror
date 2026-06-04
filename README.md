@@ -100,6 +100,14 @@ Created a health analytics dashboard to monitor calories, steps, distance, activ
 * AICE Program – ALX Africa
 
 ---
+## 📄 Resume
+
+For a detailed overview of my education, experience, projects, certifications, and technical skills:
+
+🔗 Resume:
+https://drive.google.com/file/d/1mCRDUnVybdtJL_JOYpz1T3GmLq4W6wZg/view?usp=drivesdk
+
+---
 
 ## 📫 Connect With Me
 
