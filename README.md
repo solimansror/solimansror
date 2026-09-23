@@ -1,6 +1,6 @@
 # Hi 👋, I'm Soliman Yehia
 
-### Data Analyst | Power BI Developer | AI-Powered Analytics
+### Data Analyst | ERP  Consultant | Power BI Developer | AI-Powered Analytics
 
 ---
 
